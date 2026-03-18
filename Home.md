@@ -1,10 +1,10 @@
-# Welkom bij de ***Spacefold Station*** Examen Wiki!
+# Welkom bij de ***proef van bekwaamheid*** Examen Wiki!
 
 Dit is de centrale wiki voor ons examenproject. In deze wiki vind je alle details over het proces en toegepaste regels.
 
 | Project Overzicht| 
 | --- |
-*Wij hebben gekozen om Monument valley te gebruiken als basis van ons examen. Het thema is **Aliens & Space** ... (moet nog even de rest verder schrijven)"*
+*Description van het project komt hier wanneer we een idee hebben om te gebruiken.*
 
 ---
 
@@ -25,9 +25,9 @@ Gebruik de zijbalk of de onderstaande links om door de documentatie te bladeren:
 
 | Ontwerp & Architectuur| 
 | --- |
-* **[Functioneel Ontwerp](https://github.com/Exame-Game/Mars-Crash/wiki/Functioneel-Ontwerp):** De eisen van de gebruiker en de belangrijkste features (MoSCoW).
+* **[Functioneel Ontwerp](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Functioneel-Ontwerp):** De eisen van de gebruiker en de belangrijkste features.
 * **[Technisch Ontwerp](./Technisch-Ontwerp):** De architectuur van de code, klassediagrammen en technische keuzes.
-* **[Code Conventions](https://github.com/Exame-Game/Mars-Crash/wiki/Coding-Conventions):** De afgesproken conventions voor Unity, C# en Git.
+* **[Code Conventions](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Coding-Conventions):** De afgesproken conventions voor Unity, C# en Git.
 
 | Kwaliteit &  Resultaat| 
 | --- |
