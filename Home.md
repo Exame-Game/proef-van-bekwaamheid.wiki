@@ -1,10 +1,10 @@
-# Welkom bij de ***Spacefold Station*** Examen Wiki!
+# Welkom bij de ***proef van bekwaamheid*** Examen Wiki!
 
 Dit is de centrale wiki voor ons examenproject. In deze wiki vind je alle details over het proces en toegepaste regels.
 
 | Project Overzicht| 
 | --- |
-*Wij hebben gekozen om Monument valley te gebruiken als basis van ons examen. Het thema is **Aliens & Space** ... (moet nog even de rest verder schrijven)"*
+*Description van het project komt hier wanneer we een idee hebben om te gebruiken.*
 
 ---
 
