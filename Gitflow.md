@@ -12,7 +12,7 @@ This project uses a structured branching model to maintain stability.
 * Features are developed on feature branches.
 * Pull requests must be reviewed before merging into develop.
 * All merges to develop must pass automated pipeline checks.
-# pull Request Format:
+## pull Request Format:
 ```
 ### Whats new?
 - Player Movement
