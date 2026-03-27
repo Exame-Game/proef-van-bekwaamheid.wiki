@@ -12,3 +12,17 @@ This project uses a structured branching model to maintain stability.
 * Features are developed on feature branches.
 * Pull requests must be reviewed before merging into develop.
 * All merges to develop must pass automated pipeline checks.
+# pull Request Format:
+```
+### Whats new?
+- Player Movement
+- JoyStick UI
+- Movement Network sync
+
+### How to Test
+1. open the scene
+2. connect players to host
+3. check if all movement and rotation is synced
+
+### Details
+Scene: Scenes/Development/Test Scene PlayerMovement```
