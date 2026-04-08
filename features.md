@@ -1,6 +1,6 @@
 # 1. Save System
 
-The `SaveSystem` is a static utility class that handles saving and loading any serializable class to a `.sav` file on disk. Data is serialized to JSON using `JsonUtility` and encrypted using AES-256 CBC before being written, so save files are not human-readable.
+The `SaveSystem` is a static utility class that handles saving and loading any serializable class to a `.sav` file on disk. Data is serialized to JSON using Newtonsoft Json.NET and encrypted using AES-256 CBC before being written, so save files are not human-readable.
 
 ## Files
 
@@ -11,7 +11,7 @@ The `SaveSystem` is a static utility class that handles saving and loading any s
 
 ## How It Works
 
-1. The target object is serialized to a JSON string via `JsonUtility.ToJson`.
+1. The target object is serialized to a JSON string via `JsonConvert.SerializeObject`.
 2. The JSON string is encrypted using AES-256 CBC. The key and IV are derived from two configurable strings using MD5 hashing, ensuring they are always the correct byte length regardless of input.
 3. The encrypted result is Base64-encoded and written to a `.sav` file in `Application.persistentDataPath`.
 
