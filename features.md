@@ -30,12 +30,9 @@ These can be any string of any length — they are hashed internally to the corr
 
 ## Usage
 
-### 1. Mark your class as serializable
+### 1. Create your data class
 
 ```csharp
-using System;
-
-[Serializable]
 public class PlayerData
 {
     public string playerName;
@@ -43,8 +40,6 @@ public class PlayerData
     public float  health;
 }
 ```
-
-> `JsonUtility` requires the `[Serializable]` attribute. It does not support dictionaries, properties, or private fields without `[SerializeField]`.
 
 ### 2. Save
 
@@ -95,6 +90,5 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 
 ## Limitations
 
-- **`JsonUtility` only** - does not support dictionaries, interfaces, or polymorphic types. For those, swap `JsonUtility` for Newtonsoft Json.NET while keeping the encryption logic unchanged.
 - **Hardcoded key** - the encryption key lives in the compiled binary. This prevents casual save editing but is not secure against a determined attacker.
 - **No versioning** - if the structure of a saved class changes between builds, loading an old file may produce missing or incorrect values.
