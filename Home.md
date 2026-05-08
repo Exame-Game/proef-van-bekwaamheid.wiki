@@ -32,7 +32,6 @@ Gebruik de zijbalk of de onderstaande links om door de documentatie te bladeren.
 | Ontwerp & Architectuur |
 | --- |
 
-* **[Functioneel Ontwerp](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Functioneel-Ontwerp):** De eisen van de gebruiker en de belangrijkste features.
 * **[Technisch Ontwerp](./Technisch-Ontwerp):** De architectuur van de code, klassediagrammen en technische keuzes.
 * **[Code Conventions](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Coding-Conventions):** De afgesproken conventions voor Unity, C# en Git.
 
