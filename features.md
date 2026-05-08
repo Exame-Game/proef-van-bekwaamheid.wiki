@@ -1,3 +1,11 @@
+## Architecture
+* The project uses a component-based architecture inherent to Unity.
+* Communication between systems is mostly handled via Events to maintain loose coupling.
+
+## Technical Choices
+* ScriptableObjects: Used for data-driven design (e.g., Item data).
+* Singleton Pattern: Used sparingly for global managers (e.g., Game Manager).
+
 ## Table of Contents
 
 - [Connection Manager](#connection-manager)
@@ -6,6 +14,7 @@
 - [Player Camera Manager](#player-camera-manager)
 - [Wall Occlusion](#wall-occlusion)
 - [Item System](#item-system)
+  - [Save System](#save-system)
   - [ItemSO (ScriptableObject)](#itemso-scriptableobject)
   - [Item Spawner](#item-spawner)
 - [Reset Zone](#reset-zone)
