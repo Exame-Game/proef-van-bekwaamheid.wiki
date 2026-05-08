@@ -2,7 +2,7 @@
 
 Team Roles & Members
 
-| Name | Role | Description |
+| Name | Role |
 |---|---|
 | **Florian** | `"Onderdaan"` |
 | **Leon (Dev)** | `"Scrum Master"` |
