@@ -26,7 +26,7 @@ private const string KEY = "your-32-char-key-here!!!!!!!!!!";
 private const string IV  = "your-16-char-iv!";
 ```
 
-These can be any string of any length — they are hashed internally to the correct AES key size. Change these before shipping. Anyone with these values can decrypt your save files.
+These can be any string of any length - they are hashed internally to the correct AES key size. Change these before shipping. Anyone with these values can decrypt your save files.
 
 ## Usage
 
@@ -94,7 +94,7 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 - **No versioning** - if the structure of a saved class changes between builds, loading an old file may produce missing or incorrect values.
 
 
-# Game Systems — Technical Documentation
+# Game Systems - Technical Documentation
 
 > **Engine:** Unity 6 · **Networking:** Netcode for GameObjects (NGO) · **Rendering:** URP (assumed)
 
@@ -121,7 +121,7 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 **Component type:** `MonoBehaviour`  
 **Scene:** Persistent/bootstrap scene
 
-### Overview
+### -
 
 `ConnectionManager` is the central entry point for all network session management. It handles host startup, client connection via QR code or manual IP input, disconnection recovery, and graceful teardown. It bridges the `NetworkManager` (NGO), `UnityTransport`, `QRCodeGenerator`, and `QRCodeScanner` systems.
 
@@ -156,7 +156,7 @@ On host startup, `StartHost()` also calls `QRCodeGenerator.GenerateQRCode(localI
 
 Registers a connection approval callback, starts the NGO host, and generates a QR code encoding the local LAN IP address.
 
-> **Note:** `ApprovalCheck` always approves connections and sets `CreatePlayerObject = false`. Player spawning is handled separately — see [Player Network Setup](#player-network-setup).
+> **Note:** `ApprovalCheck` always approves connections and sets `CreatePlayerObject = false`. Player spawning is handled separately - see [Player Network Setup](#player-network-setup).
 
 #### `StartClient(string ip)`
 
@@ -204,9 +204,9 @@ The callback is subscribed in `OnEnable` and unsubscribed in `OnDisable`. The nu
 **Component type:** `MonoBehaviour` (singleton, `DontDestroyOnLoad`)  
 **Scene:** Persistent/bootstrap scene
 
-### Overview
+### -
 
-`UIManager` is a singleton that controls which UI panels are active at any given time. It manages two independent state machines — one for the client-side UI and one for the host-side UI — by toggling `GameObject.SetActive` on all registered panels whenever a state transition is requested.
+`UIManager` is a singleton that controls which UI panels are active at any given time. It manages two independent state machines - one for the client-side UI and one for the host-side UI - by toggling `GameObject.SetActive` on all registered panels whenever a state transition is requested.
 
 Because it calls `DontDestroyOnLoad`, one `UIManager` instance persists across scene loads. A duplicate-instance guard in `Awake` destroys any extras.
 
@@ -275,9 +275,9 @@ Convenience wrappers that cast an integer to the corresponding enum. These are i
 **Component type:** `NetworkBehaviour`  
 **Attach to:** Player prefab
 
-### Overview
+### -
 
-`PlayerNetworkSetup` is a lightweight `NetworkBehaviour` whose sole responsibility is to register and deregister the player's `Transform` with the `PlayerCameraManager` when the network object spawns and despawns. It is intentionally minimal — all camera logic lives in `PlayerCameraManager`.
+`PlayerNetworkSetup` is a lightweight `NetworkBehaviour` whose sole responsibility is to register and deregister the player's `Transform` with the `PlayerCameraManager` when the network object spawns and despawns. It is intentionally minimal - all camera logic lives in `PlayerCameraManager`.
 
 ### Lifecycle
 
@@ -296,7 +296,7 @@ Convenience wrappers that cast an integer to the corresponding enum. These are i
 **Component type:** `MonoBehaviour` (singleton)  
 **Scene:** Gameplay scene
 
-### Overview
+### -
 
 `PlayerCameraManager` manages a Cinemachine `CinemachineTargetGroup`. When players join or leave, their transforms are added to or removed from the group. A Cinemachine camera pointed at this group will automatically frame all active players.
 
@@ -330,7 +330,7 @@ Removes the player from the target group. Cinemachine will re-frame remaining pl
 **Component type:** `NetworkBehaviour`  
 **Attach to:** Player prefab
 
-### Overview
+### -
 
 `PlayerWallOcclusion` fades out any walls or objects that come between the camera and the player, and fades them back in when the line of sight is clear. It works entirely client-side in `LateUpdate`, using `Physics.RaycastAll` to find occluding geometry and modifying material alpha and render mode at runtime.
 
@@ -340,7 +340,7 @@ It supports the **Standard** shader's `_Mode` and `_Surface` properties (compati
 
 | Field | Type | Default | Description |
 |---|---|---|---|
-| `_wallLayer` | `LayerMask` | — | Layers to test for occlusion (assign your wall layer) |
+| `_wallLayer` | `LayerMask` | - | Layers to test for occlusion (assign your wall layer) |
 | `_fadeAlpha` | `float` | `0.15` | Target alpha when occluding (0 = invisible, 1 = opaque) |
 | `_fadeSpeed` | `float` | `8.0` | Alpha change rate per second (`Mathf.MoveTowards`) |
 
@@ -348,8 +348,8 @@ It supports the **Standard** shader's `_Mode` and `_Surface` properties (compati
 
 Every `LateUpdate`, the script casts a ray from the main camera toward the player. For each hit in `_wallLayer`, all child `Renderer` components on the hit collider are collected. The script maintains a `Dictionary<Renderer, bool>` (`_rendererStates`) tracking whether each renderer is currently occluding.
 
-- **Occluding renderer** — `FadeOut()` is called: the material switches to transparent mode and alpha moves toward `_fadeAlpha`.
-- **No longer occluding** — `FadeIn()` is called: alpha moves back to `1.0`. Once fully restored, the material is switched back to opaque mode and the renderer is removed from tracking.
+- **Occluding renderer** - `FadeOut()` is called: the material switches to transparent mode and alpha moves toward `_fadeAlpha`.
+- **No longer occluding** - `FadeIn()` is called: alpha moves back to `1.0`. Once fully restored, the material is switched back to opaque mode and the renderer is removed from tracking.
 
 Null renderer entries (e.g., destroyed objects) are cleaned up each frame.
 
@@ -386,7 +386,7 @@ The item system consists of two parts: the `ItemSO` ScriptableObject that define
 **Type:** `ScriptableObject`  
 **Menu path:** `Assets > Create > ScriptableObjects > Items`
 
-#### Overview
+#### -
 
 `ItemSO` is a data container for a single item type. Create one asset per item type in the Project window and populate its fields. The `ItemSpawner` holds a list of these assets.
 
@@ -411,7 +411,7 @@ The item system consists of two parts: the `ItemSO` ScriptableObject that define
 **Attach to:** A manager GameObject in the gameplay scene  
 **Authority:** Server-only
 
-#### Overview
+#### -
 
 `ItemSpawner` populates the world with networked item objects at game start. It runs only on the server/host. For each spawn point, it checks whether an item is already present (via an overlap sphere), picks a random `ItemSO` from its list, raycasts down to find the ground surface, and spawns the item's prefab using NGO's `NetworkObject.Spawn()`.
 
@@ -460,7 +460,7 @@ Both `SpawnItems()` and `ResetItems()` return early if `NetworkManager.Singleton
 **Component type:** `MonoBehaviour`  
 **Attach to:** A trigger collider (e.g., an invisible box below the map)
 
-### Overview
+### -
 
 `ResetZone` is a kill/reset boundary. When any collider enters its trigger volume, it either destroys the object (if it's a pickup item) or teleports it to a random position above the map.
 
@@ -472,7 +472,7 @@ OnTriggerEnter(Collider other)
  └── else → teleport to (Random[0,3], 10, Random[0,3])
 ```
 
-The teleport destination is a hardcoded Y of `10`, placing objects above typical floor level so they fall back down naturally (assuming gravity/physics is active). X and Z are randomized between 0 and 2 (inclusive — `Random.Range(int, int)` is exclusive on the upper bound).
+The teleport destination is a hardcoded Y of `10`, placing objects above typical floor level so they fall back down naturally (assuming gravity/physics is active). X and Z are randomized between 0 and 2 (inclusive - `Random.Range(int, int)` is exclusive on the upper bound).
 
 > **Note:** This script uses `Destroy()` directly on pickup items. In a networked game, pickups with `NetworkObject` components should use `NetworkObject.Despawn()` instead of `Destroy()` to replicate removal to all clients. Consider updating the `PickUp` path to call `netObj.Despawn(true)` if items are networked.
 
@@ -493,7 +493,7 @@ The teleport destination is a hardcoded Y of `10`, placing objects above typical
 **Component type:** `MonoBehaviour`  
 **Attach to:** Any persistent UI GameObject
 
-### Overview
+### -
 
 `QuitGame` provides a single `Quit()` method that correctly exits the application in both the Unity Editor and in built players. Wire it to a Quit button's `OnClick()` event in the Inspector.
 

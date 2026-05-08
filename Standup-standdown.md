@@ -1,13 +1,13 @@
-# Stand-up / Stand-down — Buggler
+# Stand-up / Stand-down - Buggler
 
 ---
 
-## Week 1 — 16 t/m 20 maart
+## Week 1 - 16 t/m 20 maart
 
 ---
 
 ### Maandag 16 maart
-*Game keuze dag — geen stand-up geregistreerd.*
+*Game keuze dag - geen stand-up geregistreerd.*
 
 ---
 
@@ -24,11 +24,11 @@
 |---|---|---|
 | Leon K | Concept ideeën bedenken, teamverdeling | Ideeën opgeschreven en meegedacht |
 | Florian | Research LAN game, IT langs | Ideeën opgeschreven en meegedacht |
-| Merijn | Concept ideeën bedenken, teamverdeling | — |
+| Merijn | Concept ideeën bedenken, teamverdeling | - |
 | Leon VL | Plannen, game bedenken | Ideeën opgeschreven en meegedacht |
 | Nadine | Game concepten bedenken, style bedenken (2D/3D) | Ideeën opgeschreven en meegedacht |
 | Nola | Game concepten bedenken, style bedenken | Ideeën opgeschreven en meegedacht |
-| Lois | — | — |
+| Lois | - | - |
 
 ---
 
@@ -42,7 +42,7 @@
 | Lois | Concepten en schetsen maken | Mood/style board gemaakt, concept bedacht en schetsen |
 | Nola | Concept verder uitwerken, keuzes maken | Mood/style board gemaakt, character schetsen |
 | Nadine | Overleggen welke game gekozen wordt, concept uitwerken | Mood/style board gemaakt, concepten gemaakt |
-| Leon K | — | Concepten uitgekozen, mood/style board, netwerk telefoon functie getest |
+| Leon K | - | Concepten uitgekozen, mood/style board, netwerk telefoon functie getest |
 | Florian | Onderzoek doen naar LAN voor Unity | Concepten uitgekozen, netwerk telefoon functie getest |
 | Merijn | Onderzoek doen naar LAN voor Unity | Networkfunctie getest |
 
@@ -55,16 +55,16 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Concepten maken en schetsen | Geoefend met low poly, aan persona gewerkt |
-| Lois | — | — |
+| Lois | - | - |
 | Nola | Meer schetsen maken, wachten op klant | Smart materials gemaakt, aan persona gewerkt |
 | Nadine | Schetsen maken en smart materials samenstellen | Smart materials gemaakt, aan documentatie en persona gewerkt |
-| Leon K | — | — |
+| Leon K | - | - |
 | Florian | Voor zich werken, wachten op opdrachten | Aan eigen project gewerkt |
 | Merijn | Uitzoeken hoe je op pc kan hosten en op mobile verbinden | User feedback voor het verbinden met client/host |
 
 ---
 
-## Week 2 — 23 t/m 27 maart
+## Week 2 - 23 t/m 27 maart
 
 ---
 
@@ -75,9 +75,9 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Concepten maken voor het spel | Concept schetsen gemaakt, game concepten bedacht |
-| Lois | — | — |
+| Lois | - | - |
 | Nola | Concept bedenken | Game concepten bedacht, schetsen gemaakt |
-| Nadine | — | Game concepten bedacht, schetsen gemaakt |
+| Nadine | - | Game concepten bedacht, schetsen gemaakt |
 | Leon K | Verder aan de movement | Game concepten bedacht, networking movement geïmplementeerd |
 | Florian | Werken aan Engels examen, BUAS examen | Gewerkt aan BUAS opdracht |
 | Merijn | Verschil UI pc en telefoon | Game concepten bedacht, networking movement geïmplementeerd, extra UI |
@@ -91,9 +91,9 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Character concepten maken, art style uitkiezen | Level design, concept schetsen |
-| Nola | — | Level design, style boards |
-| Nadine | — | — |
-| Florian | — | BUAS opdracht |
+| Nola | - | Level design, style boards |
+| Nadine | - | - |
+| Florian | - | BUAS opdracht |
 | Merijn | QR code scanner werkend krijgen | QR code |
 
 ---
@@ -102,12 +102,12 @@
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
-| Leon VL | — | — |
+| Leon VL | - | - |
 | Lois | Documentatie, verdiepen in concepten, schetsen | Schetsen, concepten, wireframe, startscherm, laadscherm, spelcyclus |
 | Nola | Documentatie, level & character concepten | Level concept, character blockouts, style research |
 | Nadine | Documentatie, character style concept, level concepten uitwerken | Level concept gekozen, style gekozen, blockout level/smart material |
-| Leon K | — | — |
-| Florian | BUAS project, Engels examen | — |
+| Leon K | - | - |
+| Florian | BUAS project, Engels examen | - |
 | Merijn | Networking fixen, QR voor controller afmaken | Verbinden naar host als client, workflow multiplayer verbeterd |
 
 ---
@@ -116,17 +116,17 @@
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
-| Leon VL | — | Blockout level gemaakt, final design level |
-| Lois | — | Kleurenpaletten, concept schetsen, UI checklist, schermschetsen |
-| Nola | — | Eerste main character gemodeld, stoel gemodeld, documentatie |
-| Nadine | — | Stijl verfijnd, model gemaakt, ezel gemodeld, kruk getextured, Unity gallerij scene, documentatie |
-| Leon K | — | GitHub support, sprint planning, scrum poker, network movement getest, oplossing gezocht |
-| Florian | — | — |
-| Merijn | — | Gefixed dat client verbindt met host |
+| Leon VL | - | Blockout level gemaakt, final design level |
+| Lois | - | Kleurenpaletten, concept schetsen, UI checklist, schermschetsen |
+| Nola | - | Eerste main character gemodeld, stoel gemodeld, documentatie |
+| Nadine | - | Stijl verfijnd, model gemaakt, ezel gemodeld, kruk getextured, Unity gallerij scene, documentatie |
+| Leon K | - | GitHub support, sprint planning, scrum poker, network movement getest, oplossing gezocht |
+| Florian | - | - |
+| Merijn | - | Gefixed dat client verbindt met host |
 
 ---
 
-## Week 3 — 30 maart t/m 1 april
+## Week 3 - 30 maart t/m 1 april
 
 ---
 
@@ -134,12 +134,12 @@
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
-| Leon VL | Level | — |
+| Leon VL | Level | - |
 | Lois | UI schetsen | Achtergrond, UI layouts, style boards |
 | Nola | Character models riggen | Character rig gemaakt, walk cycle geprobeerd |
 | Nadine | Shader shiny effect, documentatie | Gloed shader, documentatie, 3D model, texture |
-| Leon K | — | Level 3D model gemaakt en getextured |
-| Florian | — | Portfolio |
+| Leon K | - | Level 3D model gemaakt en getextured |
+| Florian | - | Portfolio |
 | Merijn | Speler verbonden aan de client | Client verbinden met host |
 
 ---
@@ -149,7 +149,7 @@
 
 ---
 
-## Week 4 — 8 t/m 10 april
+## Week 4 - 8 t/m 10 april
 
 ---
 
@@ -157,11 +157,11 @@
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
-| Leon VL | — | Examen herkansing, pull request, models gemaakt |
-| Lois | UI schetsen start | — |
+| Leon VL | - | Examen herkansing, pull request, models gemaakt |
+| Lois | UI schetsen start | - |
 | Nola | Idle animation, walk, carry, moodboard environment | Idle animatie, 2 carry animaties, aardbei |
 | Nadine | Main character texturing, shaders lamp, items modellen | 3D models gemaakt en getextured, shader |
-| Leon K | — | Object pakken |
+| Leon K | - | Object pakken |
 | Florian | Ekster | Item data, inventory data, save system |
 | Merijn | Movement in develop, QR code scanner | Setup level, demo level, movement, networking, pull request |
 
@@ -172,11 +172,11 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Verder met items voor level | Getextured, items gemaakt, presentatie |
-| Lois | — | UI, presentatie, documentatie, examen |
+| Lois | - | UI, presentatie, documentatie, examen |
 | Nola | Items maken, animatie | Idle animatie, aardbei, pull request, presentatie |
-| Nadine | — | Getextured, art sheet, examen NL |
-| Leon K | — | — |
-| Florian | — | Inventory afgemaakt |
+| Nadine | - | Getextured, art sheet, examen NL |
+| Leon K | - | - |
+| Florian | - | Inventory afgemaakt |
 | Merijn | Setup level, basis items | Demo level |
 
 ---
@@ -195,7 +195,7 @@
 
 ---
 
-## Week 5 — 13 t/m 17 april
+## Week 5 - 13 t/m 17 april
 
 ---
 
@@ -207,8 +207,8 @@
 | Lois | UI | Documentatie, UI, GitHub |
 | Nola | Documentatie, character animatie, item texturing | Getextured, documentatie, pull request |
 | Nadine | Documentatie, beveiliger en 3D items | Getextured, documentatie |
-| Leon K | — | — |
-| Florian | — | Items |
+| Leon K | - | - |
+| Florian | - | Items |
 | Merijn | Pull request, Florian items | Pull request, muren doorzichtig, level blockout |
 
 ---
@@ -217,11 +217,11 @@
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
-| Leon VL | — | Level in Unity, level in elkaar gezet |
-| Lois | — | UI, documentatie |
+| Leon VL | - | Level in Unity, level in elkaar gezet |
+| Lois | - | UI, documentatie |
 | Nola | Items, character animations, documentatie | Getextured, photoshoot |
 | Nadine | Character texturen, licht shader, documentatie | Getextured, documentatie |
-| Leon K | — | — |
+| Leon K | - | - |
 | Florian | Betoog Nederlands, item spawning | Items |
 | Merijn | Betoog Nederlands, pull request, items | Geholpen met GitHub |
 
@@ -233,10 +233,10 @@
 |---|---|---|
 | Leon VL | Level opbouw | Level opbouw, gemodeld, textures |
 | Lois | UI, documentatie | UI, documentatie |
-| Nola | — | — |
+| Nola | - | - |
 | Nadine | Beveiliger, documentatie | Item list, getextured, documentatie |
-| Leon K | — | — |
-| Florian | — | Enemies, Merijn en Leon geholpen |
+| Leon K | - | - |
+| Florian | - | Enemies, Merijn en Leon geholpen |
 | Merijn | Items spawning | Items spawning |
 
 ---
@@ -250,12 +250,12 @@
 | Nola | Animatie | Geanimeerd, enemy model |
 | Nadine | Eigen documentatie, takenlijst | Gemodeld, getextured, documentatie |
 | Leon K | Pick-up items, UI | Pick-up, interact |
-| Florian | Enemies | — |
+| Florian | Enemies | - |
 | Merijn | UI | Examen |
 
 ---
 
-## Week 6 — 20 t/m 22 april
+## Week 6 - 20 t/m 22 april
 
 ---
 
@@ -275,13 +275,13 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Documentatie, props voor de level | Bed afgemaakt, indeling veranderd, PowerPoint |
-| Nadine | Documentatie | — |
+| Nadine | Documentatie | - |
 | Leon K | Pick-up en drop afmaken | Item interactie afgemaakt |
-| Merijn | UI setup (vanuit huis) | — |
+| Merijn | UI setup (vanuit huis) | - |
 
 ---
 
-## Week 7 — 6 mei
+## Week 7 - 6 mei
 
 ---
 
@@ -292,7 +292,7 @@
 | Leon VL | Substance, dingen in Unity zetten | Documentatie, textures |
 | Lois | UI | UI, documentatie |
 | Nola | Pull request, dingen in Unity | Documentatie, pocketwatch |
-| Nadine | — | Documentatie |
+| Nadine | - | Documentatie |
 | Leon K | Documentatie, item collection | Item collection systeem, sterren |
 | Florian | Nederlands examen | Animatie controller |
 | Merijn | Documentatie | Level PR |
@@ -304,7 +304,7 @@
 | Naam | Stand-up | Stand-down |
 |---|---|---|
 | Leon VL | Level inhoud en scaling | Documentatie, level onderbouw |
-| Lois | — | UI, examen |
+| Lois | - | UI, examen |
 | Nadine | Documentatie | Documentatie |
 | Florian | Animatie | Animatie controller |
 | Merijn | Level | Leon geholpen, pull request, item deposit |

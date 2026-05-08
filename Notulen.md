@@ -1,8 +1,8 @@
-# Notulen — Buggler (in het nederlands want het is in het nederlands geschreven)
+# Notulen - Buggler (in het nederlands want het is in het nederlands geschreven)
 
 ---
 
-## Sprint 1 — 18 maart t/m 10 april
+## Sprint 1 - 18 maart t/m 10 april
 
 ---
 
@@ -10,7 +10,7 @@
 
 **Doel:** Elk teamlid presenteert een game-idee; samen kiezen we het beste concept.
 
-#### Ronde 1 — ingediende ideeën
+#### Ronde 1 - ingediende ideeën
 
 - Split Wheel
 - Did Netflix Do
@@ -20,7 +20,7 @@
 - Pit Stop Simulator
 - Moving Out
 
-#### Ronde 2 — shortlist
+#### Ronde 2 - shortlist
 
 - Moving Out *(later hernoemd naar Buggler)*
 - Florist Simulator
@@ -65,7 +65,7 @@ De speler start in een vogelnest. Om het spel te beginnen vallen de insect-spele
 #### Feedback van opdrachtgever
 
 - Begin de presentatie met het uitleggen van het volledige concept.
-- De bediening met de controller moet vloeiend aanvoelen — geen lag, geen schokkerige beweging.
+- De bediening met de controller moet vloeiend aanvoelen - geen lag, geen schokkerige beweging.
 - Maak duidelijk: wat doe je, wat is er leuk aan, en hoe werk je samen?
 - Denk goed na over de samenwerking en hoe lang het duurt om het level te voltooien. Houd het niet te ingewikkeld.
 - Direct control = geen lag. Gebruik een USB-dock indien nodig. Speel lokaal via kabel als dat vloeiender is.
@@ -84,7 +84,7 @@ De speler start in een vogelnest. Om het spel te beginnen vallen de insect-spele
 | **Hatch** | Speler 1 opent luik, Speler 2 kruipt erdoor en vice versa. | Vereist minimaal 2 spelers. |
 | **Camera's** | Knop drukt camera tijdelijk uit; camera heeft een field of view. | Camera draait van links naar rechts; blijf buiten het zichtsveld. |
 
-#### Level layout — actiepunten
+#### Level layout - actiepunten
 
 - [ ] Muren lager en smaller maken zodat ze minder dominant zijn.
 - [ ] Verschillende layouts uitproberen.
@@ -122,7 +122,7 @@ De speler start in een vogelnest. Om het spel te beginnen vallen de insect-spele
 
 ---
 
-## Sprint 2 — 12 april t/m 24 april
+## Sprint 2 - 12 april t/m 24 april
 
 ---
 
@@ -132,12 +132,12 @@ De speler start in een vogelnest. Om het spel te beginnen vallen de insect-spele
 
 #### Feedback van opdrachtgever
 
-- Gebruik het feit dat developers er niet zijn niet als excuus — blijf doorwerken bij obstakels.
+- Gebruik het feit dat developers er niet zijn niet als excuus - blijf doorwerken bij obstakels.
 - Zonder speelbare build is feedback geven niet mogelijk.
 - Hoe dicht kunnen we komen bij een game die door twee spelers gespeeld kan worden?
 - De art ziet er mooi uit; bewakers zijn leuk, maar de witte bloemen als achtergrond zijn afleidend.
 - De game oogt erg flat. Voeg meer chrome toe. Geef de flat style een meer 3D-effect.
-- Kwaliteit verbetert — zorg dat je de trend bijhoudt.
+- Kwaliteit verbetert - zorg dat je de trend bijhoudt.
 
 #### Uitdagingen
 
