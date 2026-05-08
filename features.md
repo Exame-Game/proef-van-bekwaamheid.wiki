@@ -19,6 +19,7 @@
   - [Item Spawner](#item-spawner)
 - [Reset Zone](#reset-zone)
 - [Quit Game](#quit-game)
+- [Player Animation Controller](#player-animation-controller)
 
 ---
 
