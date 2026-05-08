@@ -1,6 +1,4 @@
-# Pipeline
-
-Team Roles & Members
+# Team Roles & Members
 
 | Name | Role |
 |---|---|
@@ -14,7 +12,7 @@ Team Roles & Members
 
 # Tools
 * **GitHub**: For version control and code hosting.
-* **Unity**: For game development and building.
+* - **Unity**: For game development and building.
 * **Visual Studio**: For code editing and debugging.
 * **Visual Studio Code**: For code editing and colour blindness support.
 * **Claud AI**: For AI-assisted coding and problem-solving.
