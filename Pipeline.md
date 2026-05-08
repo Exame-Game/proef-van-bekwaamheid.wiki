@@ -5,12 +5,12 @@ Team Roles & Members
 | Name | Role |
 |---|---|
 | **Florian** | `"Onderdaan"` |
-| **Leon (Dev)** | `"Scrum Master"` |
-| **Merijn** | `"Lead Dev"` |
-| **Leon (Art)** | `"Notulist"` |
-| **Nola** | `"Art Lead"` |
-| **Nadine** | `"Backup Art Lead"` |
-| **Lois** | `"Product Owner"` |
+| **Leon (Dev)** | `Scrum Master` |
+| **Merijn** | `Lead Dev` |
+| **Leon (Art)** | `Notulist` |
+| **Nola** | `Art Lead` |
+| **Nadine** | `Backup Art Lead` |
+| **Lois** | `Product Owner` |
 
 # Tools
 * **GitHub**: For version control and code hosting.
