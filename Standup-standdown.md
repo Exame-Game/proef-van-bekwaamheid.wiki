@@ -285,7 +285,7 @@
 
 ---
 
-### Maandag 6 mei *(1)*
+### Woensdag 6 mei
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
@@ -299,7 +299,7 @@
 
 ---
 
-### Maandag 6 mei *(2)*
+### Donderdag 7 mei
 
 | Naam | Stand-up | Stand-down |
 |---|---|---|
