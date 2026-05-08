@@ -28,7 +28,7 @@
 **Component type:** `MonoBehaviour`  
 **Scene:** Persistent/bootstrap scene
 
-### -
+
 
 `ConnectionManager` is the central entry point for all network session management. It handles host startup, client connection via QR code or manual IP input, disconnection recovery, and graceful teardown. It bridges the `NetworkManager` (NGO), `UnityTransport`, `QRCodeGenerator`, and `QRCodeScanner` systems.
 
@@ -49,10 +49,10 @@ The script uses a compile-time flag (`HOST_BUILD`) and Unity Multiplayer Play Mo
 ```
 Start()
  ├── [UNITY_EDITOR] Read PlayMode tags
- │    ├── Tag == "Host"  → StartHost()
- │    └── else           → StartClient mode, begin ScanQRLoop()
- ├── [HOST_BUILD]        → StartHost()
- └── [default / mobile] → StartClient mode, begin ScanQRLoop()
+ │    ├── Tag == "Host"  -> StartHost()
+ │    └── else           -> StartClient mode, begin ScanQRLoop()
+ ├── [HOST_BUILD]        -> StartHost()
+ └── [default / mobile] -> StartClient mode, begin ScanQRLoop()
 ```
 
 On host startup, `StartHost()` also calls `QRCodeGenerator.GenerateQRCode(localIP)` so clients can scan the code immediately.
@@ -111,7 +111,7 @@ The callback is subscribed in `OnEnable` and unsubscribed in `OnDisable`. The nu
 **Component type:** `MonoBehaviour` (singleton, `DontDestroyOnLoad`)  
 **Scene:** Persistent/bootstrap scene
 
-### -
+
 
 `UIManager` is a singleton that controls which UI panels are active at any given time. It manages two independent state machines - one for the client-side UI and one for the host-side UI - by toggling `GameObject.SetActive` on all registered panels whenever a state transition is requested.
 
@@ -172,7 +172,7 @@ Activates exactly one client panel and deactivates all others. This is the prima
 
 Convenience wrappers that cast an integer to the corresponding enum. These are intended for Unity UI Button `OnClick()` events, where enum values cannot be passed directly.
 
-> **Usage tip:** In the Unity Inspector, wire Button `OnClick()` → `UIManager.SetClientUIStateFromInt` and pass the integer value of the target `ClientUIState`.
+> **Usage tip:** In the Unity Inspector, wire Button `OnClick()` -> `UIManager.SetClientUIStateFromInt` and pass the integer value of the target `ClientUIState`.
 
 ---
 
@@ -182,7 +182,7 @@ Convenience wrappers that cast an integer to the corresponding enum. These are i
 **Component type:** `NetworkBehaviour`  
 **Attach to:** Player prefab
 
-### -
+
 
 `PlayerNetworkSetup` is a lightweight `NetworkBehaviour` whose sole responsibility is to register and deregister the player's `Transform` with the `PlayerCameraManager` when the network object spawns and despawns. It is intentionally minimal - all camera logic lives in `PlayerCameraManager`.
 
@@ -203,7 +203,7 @@ Convenience wrappers that cast an integer to the corresponding enum. These are i
 **Component type:** `MonoBehaviour` (singleton)  
 **Scene:** Gameplay scene
 
-### -
+
 
 `PlayerCameraManager` manages a Cinemachine `CinemachineTargetGroup`. When players join or leave, their transforms are added to or removed from the group. A Cinemachine camera pointed at this group will automatically frame all active players.
 
@@ -237,7 +237,6 @@ Removes the player from the target group. Cinemachine will re-frame remaining pl
 **Component type:** `NetworkBehaviour`  
 **Attach to:** Player prefab
 
-### -
 
 `PlayerWallOcclusion` fades out any walls or objects that come between the camera and the player, and fades them back in when the line of sight is clear. It works entirely client-side in `LateUpdate`, using `Physics.RaycastAll` to find occluding geometry and modifying material alpha and render mode at runtime.
 
@@ -266,8 +265,6 @@ Null renderer entries (e.g., destroyed objects) are cleaned up each frame.
 |---|---|---|---|---|
 | Transparent | `3` | `1` | `3000` | `0` |
 | Opaque | `0` | `0` | `-1` (default) | `1` |
-
-> **Warning:** This script modifies materials at runtime. If materials are shared (not instanced), changes will affect all objects using that material. Ensure occludable walls use unique material instances, or use `renderer.material` (which auto-instances) rather than `renderer.sharedMaterial`.
 
 ### Cleanup on Despawn
 
@@ -383,7 +380,7 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 
 ## Game Systems - Technical Documentation
 
-> **Engine:** Unity 6 · **Networking:** Netcode for GameObjects (NGO) · **Rendering:** URP (assumed)
+> **Engine:** Unity 6 · **Networking:** Netcode for GameObjects (NGO) · **Rendering:** URP
 
 ---
 
@@ -392,8 +389,6 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 **Script:** `ItemSO.cs`  
 **Type:** `ScriptableObject`  
 **Menu path:** `Assets > Create > ScriptableObjects > Items`
-
-#### -
 
 `ItemSO` is a data container for a single item type. Create one asset per item type in the Project window and populate its fields. The `ItemSpawner` holds a list of these assets.
 
@@ -407,8 +402,6 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 | `Weight` | `float` | Item weight (used for inventory constraints) |
 | `Name` | `string` | Display name |
 
-> `Rarity` is assumed to be a custom enum defined elsewhere in the project. Ensure it is defined before using `ItemSO` assets.
-
 ---
 
 ### Item Spawner
@@ -417,8 +410,6 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 **Component type:** `MonoBehaviour`  
 **Attach to:** A manager GameObject in the gameplay scene  
 **Authority:** Server-only
-
-#### -
 
 `ItemSpawner` populates the world with networked item objects at game start. It runs only on the server/host. For each spawn point, it checks whether an item is already present (via an overlap sphere), picks a random `ItemSO` from its list, raycasts down to find the ground surface, and spawns the item's prefab using NGO's `NetworkObject.Spawn()`.
 
@@ -438,7 +429,7 @@ Files are saved to `Application.persistentDataPath` with a `.sav` extension.
 SpawnItems()
  For each spawn point:
   1. Stop if _currentItems >= _maxItems
-  2. OverlapSphere at spawn point on _itemLayer → skip if item already there
+  2. OverlapSphere at spawn point on _itemLayer -> skip if item already there
   3. Pick a random ItemSO from AvailableItems
   4. Raycast downward from spawn point on _groundLayer
   5. Instantiate prefab at hit.point
@@ -453,8 +444,6 @@ The Y-position adjustment uses `item.Collider.bounds.extents.y`, so the item res
 
 Despawns and destroys all current `Item` objects in the scene, resets the counter, then calls `SpawnItems()` again. This can be called from a game-round-reset flow (e.g., tied to `ResetZone` or a round manager).
 
-> `ResetItems()` uses `FindObjectsOfType<Item>()` which can be slow in large scenes. For performance at scale, consider maintaining an explicit list of spawned items.
-
 #### Server Authority
 
 Both `SpawnItems()` and `ResetItems()` return early if `NetworkManager.Singleton.IsServer` is `false`. This ensures item state is only ever driven by the server.
@@ -467,23 +456,17 @@ Both `SpawnItems()` and `ResetItems()` return early if `NetworkManager.Singleton
 **Component type:** `MonoBehaviour`  
 **Attach to:** A trigger collider (e.g., an invisible box below the map)
 
-### -
-
 `ResetZone` is a kill/reset boundary. When any collider enters its trigger volume, it either destroys the object (if it's a pickup item) or teleports it to a random position above the map.
 
 ### Behavior
 
 ```
 OnTriggerEnter(Collider other)
- ├── Layer == "PickUp" → Destroy(other.gameObject)
- └── else → teleport to (Random[0,3], 10, Random[0,3])
+ ├── Layer == "PickUp" -> Destroy(other.gameObject)
+ └── else -> teleport to (Random[0,3], 10, Random[0,3])
 ```
 
 The teleport destination is a hardcoded Y of `10`, placing objects above typical floor level so they fall back down naturally (assuming gravity/physics is active). X and Z are randomized between 0 and 2 (inclusive - `Random.Range(int, int)` is exclusive on the upper bound).
-
-> **Note:** This script uses `Destroy()` directly on pickup items. In a networked game, pickups with `NetworkObject` components should use `NetworkObject.Despawn()` instead of `Destroy()` to replicate removal to all clients. Consider updating the `PickUp` path to call `netObj.Despawn(true)` if items are networked.
-
-> **Note:** The reset coordinates are placeholder values. These should be updated to match your actual map's safe reset positions.
 
 ### Setup
 
@@ -500,7 +483,7 @@ The teleport destination is a hardcoded Y of `10`, placing objects above typical
 **Component type:** `MonoBehaviour`  
 **Attach to:** Any persistent UI GameObject
 
-### -
+
 
 `QuitGame` provides a single `Quit()` method that correctly exits the application in both the Unity Editor and in built players. Wire it to a Quit button's `OnClick()` event in the Inspector.
 
