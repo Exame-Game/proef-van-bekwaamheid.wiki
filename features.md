@@ -504,3 +504,63 @@ The `#if UNITY_EDITOR` guard prevents `Application.Quit()` from being compiled i
 1. Attach `QuitGame` to a UI GameObject.
 2. In the Inspector, wire a Button's `OnClick()` to `QuitGame.Quit()`.
 
+## Player Animation Controller
+
+**Script:** `PlayerAnimationController.cs`
+**Component type:** `MonoBehaviour`
+**Attach to:** Player prefab
+
+
+
+`PlayerAnimationController` drives player animations by syncing Unity Animator parameters with the player's runtime state. It handles walking, carrying, and a **special idle** animation that triggers automatically after the player has been idle for a random duration.
+
+### Inspector Fields
+
+| Field | Type | Description |
+|---|---|---|
+| `animator` | `Animator` | The Animator component to control |
+| `_minWait` | `float` | Minimum seconds to wait before the special idle triggers |
+| `_maxWait` | `float` | Maximum seconds to wait before the special idle triggers |
+
+### Animator Parameters
+
+Ensure the following parameters exist in your Animator Controller asset with the correct types.
+
+| Parameter Name | Type | Set By |
+|---|---|---|
+| `walking` | Bool | `SetWalk()` |
+| `carrying` | Bool | `SetGrab()` |
+| `specialIdle` | Trigger | `DoSpecialIdle()` coroutine |
+
+### Methods
+
+#### `SetWalk(bool walking)`
+
+Updates the walking animation state. Call this from the movement system whenever the player starts or stops moving.
+
+#### `SetGrab(bool grabbing)`
+
+Updates the carrying animation state. Call this from the item system whenever the player picks up or drops an item.
+
+### Special Idle Behaviour
+
+When the player is neither walking nor carrying, a coroutine (`DoSpecialIdle`) starts and waits a random number of seconds between `_minWait` and `_maxWait`, then fires the `specialIdle` trigger.
+
+After triggering, the coroutine resets so the cycle repeats. If the player moves or picks something up before the timer expires, the coroutine is cancelled and restarts from zero once the player goes idle again.
+```
+Update()
+ ├── isIdle == false -> StopCoroutine if running, return
+ └── isIdle == true  -> start DoSpecialIdle if not already running
+
+DoSpecialIdle()
+ 1. Wait Random(_minWait, _maxWait) seconds
+ 2. Fire "specialIdle" trigger on Animator
+ 3. Reset coroutine ref -> cycle repeats on next Update
+```
+### Setup
+
+1. Attach `PlayerAnimationController` to the player GameObject alongside its `Animator`.
+2. Wire the `Animator` reference in the Inspector.
+3. Ensure your Animator Controller has `walking` (Bool), `carrying` (Bool), and `specialIdle` (Trigger) parameters.
+4. Set `_minWait` and `_maxWait` to control how often the special idle plays.
+5. Call `SetWalk()` and `SetGrab()` from the relevant systems.
