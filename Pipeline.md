@@ -26,8 +26,10 @@
 
 * **Art & Design Tools**:
 	- **Blender**: For 3D modeling and asset creation.
-	- **Moeder**: For general support and motivation <3>.
 	- **Subtance Painter**: For texturing and material creation.
 	- **Photoshop**: For 2D art and texture editing.
 	- **Procreate**: For digital painting and concept art.
 	- **Krita**: For digital painting and concept art.
+
+* **Special Thanks**:
+	- **Moeder**: For general support and motivation <3.
