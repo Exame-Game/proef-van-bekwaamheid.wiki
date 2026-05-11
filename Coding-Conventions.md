@@ -413,6 +413,14 @@ public class PlayerCombat : MonoBehaviour
         s_TotalAttacks++;
         DamageDealt?.Invoke(_damage);
     }
+
+    private void PerformAttack(GameObject target)
+    {
+        _lastAttackTime = Time.time;
+        _isAttacking = false;
+        s_TotalAttacks++;
+        DamageDealt?.Invoke(target, _damage);
+    }
 }
 ```
 
@@ -640,6 +648,17 @@ namespace MarsGame
         }
 
         // ── Private Methods ────────────────────────
+        private void UpdateHealthUI()
+        {
+            TextMeshProUGUI UI = GetComponent<TextMeshProUGUI>();
+            Playerhealth playerHealth = GetComponent<Playerhealth>();
+
+            if (!UI || !playerHealth)
+                return;
+            
+            UI.text = playerhealth.ToString();
+        }
+
         private void ApplyDamage(GameObject target)
         {
             if (!target.TryGetComponent(out IDamageable damageable))
