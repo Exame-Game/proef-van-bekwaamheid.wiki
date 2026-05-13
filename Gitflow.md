@@ -23,9 +23,9 @@ This project uses a structured branching model to maintain stability.
 - Movement Network sync
 
 ### How to Test
-1. open the scene
+1. open the `VoorbeeldScene`
 2. connect players to host
 3. check if all movement and rotation is synced
 
 ### Details
-Scene: Scenes/Development/Test Scene PlayerMovement```
+Scene: `Scenes/VoorbeeldScene`
