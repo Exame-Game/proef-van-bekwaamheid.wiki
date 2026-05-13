@@ -29,3 +29,18 @@ This project uses a structured branching model to maintain stability.
 
 ### Details
 Scene: `Scenes/VoorbeeldScene`
+```
+
+## Example In Preview
+### Whats new?
+- Player Movement
+- JoyStick UI
+- Movement Network sync
+
+### How to Test
+1. open the `VoorbeeldScene`
+2. connect players to host
+3. check if all movement and rotation is synced
+
+### Details
+Scene: `Scenes/VoorbeeldScene`
