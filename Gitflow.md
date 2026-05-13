@@ -15,7 +15,7 @@ This project uses a structured branching model to maintain stability.
 * Pull requests must be reviewed before merging into develop.
 * All merges to develop must pass [Code Conventions](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Coding-Conventions) checks.
 ## pull Request Format:
-### PR Name has to be the feature (e.g. `Player Animations`) Make sure to use capitals at the start of each word
+### PR Name has to be the feature (e.g. `Player Animations`) Make sure to use capitals at the start of each word & create a PR Thread in the discord, pinging another dev to have then review the PR.
 ```
 ### Whats new?
 - Player Movement
