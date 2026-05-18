@@ -436,13 +436,14 @@ Within each category, order by access level: public -> internal -> protected -> 
 
 Within each access level, order by Data Type in the following descending order:
 1. Classes (e.g., Rigidbody, Transform, BasePlayerMovement)
-2. Vectors (e.g., Vector3, Vector2)
-3. bool
-4. int
-5. float
-6. double
-7. char
-8. string
+2. Custom Structs
+3. Vectors (e.g., Vector3, Vector2)
+4. bool
+5. int
+6. float
+7. double
+8. char
+9. string
 
 Example:
 ```csharp
