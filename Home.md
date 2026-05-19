@@ -7,7 +7,7 @@ Dit is de centrale wiki voor ons examenproject. In deze wiki vind je alle detail
 | Project Overzicht |
 | --- |
 
-**Buggler** is een coöperatief party game waarbij twee spelers als insecten samenwerken om waardevolle items uit een level te stelen. Items worden uit het raam gegooid, opgevangen door een vogel en naar zijn nest gebracht. Spelers moeten samenwerken, items zorgvuldig behandelen en bewakers ontwijken voordat de tijd op is.
+**Buggler** is een coöperatief party game waarbij twee of meer spelers als insecten samenwerken om waardevolle items uit een level te stelen. Items worden door middel van droppen of gooien in ee drop-box gedaan waardoor je punten kan verzamelen. wanneer het eerste item wordt opgepakt gaat er een alarm af en heb je nog maar een bepaalde tijd om alle items te stelen. Behaal zo veel mogelijk punten!
 
 ---
 
@@ -32,7 +32,7 @@ Gebruik de zijbalk of de onderstaande links om door de documentatie te bladeren.
 | Ontwerp & Architectuur |
 | --- |
 
-* **[Features](./Features):** De architectuur van de code, klassediagrammen en technische keuzes.
+* **[Features](./Features):** De architectuur van de code, class-diagrammen en technische keuzes.
 * **[Code Conventions](https://github.com/Exame-Game/proef-van-bekwaamheid/wiki/Coding-Conventions):** De afgesproken conventions voor Unity, C# en Git.
 
 ---
