@@ -10,22 +10,6 @@
 
 ## Table of Contents
 
-- [Connection Manager](#connection-manager)
-- [UI Manager](#ui-manager)
-- [Player Network Setup](#player-network-setup)
-- [Player Camera Manager](#player-camera-manager)
-- [Wall Occlusion](#wall-occlusion)
-- [Item System](#item-system)
-  - [Save System](#save-system)
-  - [ItemSO (ScriptableObject)](#itemso-scriptableobject)
-  - [Item Spawner](#item-spawner)
-- [Reset Zone](#reset-zone)
-- [Quit Game](#quit-game)
-- [Player Animation Controller](#player-animation-controller)
-
-
-## New Table of Contents
-
 ### Camera Features
 - [Player Camera Manager](#player-camera-manager)
 - [Player network Setup](#player-network-setup)
