@@ -1,5 +1,3 @@
-# Technical Design
- 
 > **Engine:** Unity 6 · **Networking:** Netcode for GameObjects (NGO) · **Rendering:** URP
  
 ## Table of Contents
