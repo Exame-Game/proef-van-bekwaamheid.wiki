@@ -23,6 +23,34 @@
 - [Quit Game](#quit-game)
 - [Player Animation Controller](#player-animation-controller)
 
+
+## New Table of Contents
+
+### Camera Features
+- [Player Camera Manager](#player-camera-manager)
+- [Wall Occlusion](#wall-occlusion)
+
+### Item Features
+- [Item System](#item-system)
+  - [Save System](#save-system)
+  - [ItemSO (ScriptableObject)](#itemso-scriptableobject)
+  - [Item Spawner](#item-spawner)
+
+### Multiplayer Networking Features
+- [Player Network Setup](#player-network-setup)
+- [Connection Manager](#connection-manager)
+
+### Player Features
+- [Player Animation Controller](#player-animation-controller)
+- [Player Controller](#player-animation-controller)
+
+### UI Features
+- [UI Manager](#ui-manager)
+
+### Misc  Features
+- [Reset Zone](#reset-zone)
+- [Quit Game](#quit-game)
+
 ---
 
 ## Connection Manager
