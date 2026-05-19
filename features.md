@@ -4,7 +4,9 @@
 
 ## Technical Choices
 * ScriptableObjects: Used for data-driven design (e.g., Item data).
-* Singleton Pattern: Used sparingly for global managers (e.g., Game Manager).
+* Singleton Pattern: Used sparingly for global managers (e.g., Game Managers).
+* Unity NGO: Used for Local Multiplayer.
+* DoTween (pro): Used for simple animations & tweens (e.g., UI Animations).
 
 ## Table of Contents
 
