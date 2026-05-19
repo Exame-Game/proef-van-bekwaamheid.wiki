@@ -28,6 +28,7 @@
 
 ### Camera Features
 - [Player Camera Manager](#player-camera-manager)
+- [Player network Setup](#player-network-setup)
 - [Wall Occlusion](#wall-occlusion)
 
 ### Item Features
@@ -35,14 +36,24 @@
   - [Save System](#save-system)
   - [ItemSO (ScriptableObject)](#itemso-scriptableobject)
   - [Item Spawner](#item-spawner)
+  - [Inventory System](#Inventory-System)
+
+### Points System
+- [Level Stars](#level-stars)
+
+### Game Timer
+- [Game Timer](#game-timer)
+- [Day & Night Cycle](#day-and-night-cycle)
 
 ### Multiplayer Networking Features
-- [Player Network Setup](#player-network-setup)
 - [Connection Manager](#connection-manager)
+- [QRCode Scanner](#qrcode-scanner)
+- [QRCode Generator](#qrcode-generator)
+- [UI Manager](#ui-manager)
 
 ### Player Features
+- [Player Controller](#player-controller)
 - [Player Animation Controller](#player-animation-controller)
-- [Player Controller](#player-animation-controller)
 
 ### UI Features
 - [UI Manager](#ui-manager)
