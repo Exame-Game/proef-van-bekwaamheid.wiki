@@ -13,7 +13,7 @@
 # Tools
 * **Development Tools**:
 	- **[Github](https://github.com/Exame-Game/proef-van-bekwaamheid)**: For version control and code hosting.
-	- **Unity 6.3 LTS (6000.3.7f1)**: For game development and building.
+	- **Unity 6.3 LTS ([6000.3.7f1](https://unity.com/releases/editor/whats-new/6000.3.7f1#notes))**: For game development and building.
 	- **Visual Studio**: For code editing and debugging.
 	- **Visual Studio Code**: For code editing and colour blindness support.
 	- **Claude AI**: For AI-assisted coding and problem-solving.

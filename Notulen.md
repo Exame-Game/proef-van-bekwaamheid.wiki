@@ -1,4 +1,5 @@
-# Notulen - Buggler (in het nederlands want het is in het nederlands geschreven)
+# Notulen - Buggler
+> Notules zijn in het Nederlands geschreven, omdat we alle notulen in het Nederlands uitvoeren. Ze bevatten verslagen van meetings, sprint reviews, en retrospectives.
 
 ---
 

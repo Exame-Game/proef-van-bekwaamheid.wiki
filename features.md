@@ -54,8 +54,6 @@
 **Component type:** `MonoBehaviour`  
 **Scene:** Persistent/bootstrap scene
 
-
-
 `ConnectionManager` is the central entry point for all network session management. It handles host startup, client connection via QR code or manual IP input, disconnection recovery, and graceful teardown. It bridges the `NetworkManager` (NGO), `UnityTransport`, `QRCodeGenerator`, and `QRCodeScanner` systems.
 
 The script uses a compile-time flag (`HOST_BUILD`) and Unity Multiplayer Play Mode tags (`Host`) to automatically determine whether the running instance should behave as a host or a client, eliminating manual configuration during development and in production builds.
