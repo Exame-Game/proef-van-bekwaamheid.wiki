@@ -23,20 +23,37 @@ Up to **4 players** can join the same session, each controlling their own bug fr
  
 ## Gameplay Loop
  
-```
-Players connect via phone
-        ↓
-All bugs spawn in the art gallery
-        ↓
-Players explore and find items
-        ↓
-A player picks up an item → alarm triggered → timer starts
-        ↓
-Players race to collect as many items as possible before time runs out
-        ↓
-Timer expires → round ends → score screen
-        ↓
-Stars awarded based on total items collected
+```mermaid
+flowchart TD
+    subgraph PLAYER["📱 Player"]
+        P1[Open app] --> P2[Press start]
+        P2 --> P3A[Scan QR code]
+        P2 --> P3B[Input IP manually]
+        P3A --> P4[Connected]
+        P3B --> P4
+    end
+
+    subgraph HOST["🖥️ Host"]
+        H1[Open application on PC or TV] --> H2[Wait for players to join]
+        H2 --> H3[Press start when ready]
+    end
+
+    P4 --> H2
+    H3 --> T1
+
+    subgraph TOGETHER["🎮 Together"]
+        T1[Players explore and find items] --> T2[Player picks up an item]
+        T2 --> T3[Alarm and timer start]
+        T3 --> T4[Players race to collect items]
+        T4 --> T5{Timer expired?}
+        T5 -- No --> T4
+        T5 -- Yes --> T6[Stars awarded and end screen shown]
+        T6 --> T7{Reset pressed?}
+        T7 -- Yes --> RECONNECT[Players reconnect from scratch]
+    end
+
+    classDef reset fill:#534AB7,stroke:#3C3489,color:#EEEDFE
+    class RECONNECT reset
 ```
  
 ---
