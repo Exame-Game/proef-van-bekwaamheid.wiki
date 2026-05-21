@@ -3,12 +3,12 @@
 This project uses a structured branching model to maintain stability.
 
 ## Branching Model
-* main: Contains stable, production-ready code.
-* develop: The main integration branch for ongoing development.
-* feature/branch-name: Used for developing individual features.
-* art/branch-name: Used for creating and integrating art assets.
-* hotfix/branch-name: Used for immediate fixes to the main branch.
-* release/branch-name: Used for preparing releases, including final testing and bug fixes.
+* `main`: Contains stable, production-ready code.
+* `develop`: The main integration branch for ongoing development.
+* `feature/branch-name`: Used for developing individual features.
+* `art/branch-name`: Used for creating and integrating art assets.
+* `hotfix/branch-name`: Used for immediate fixes to the main branch.
+* `release/branch-name`: Used for preparing releases, including final testing and bug fixes.
 
 ---
 

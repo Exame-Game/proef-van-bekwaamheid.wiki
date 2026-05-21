@@ -1,6 +1,6 @@
 ## Architecture
 * The project uses a component-based architecture inherent to Unity.
-* Communication between systems is mostly handled via Events to maintain loose coupling.
+* Communication between systems is mostly handled via (unity) Events to maintain loose coupling.
 
 ## Technical Choices
 * ScriptableObjects: Used for data-driven design (e.g., Item data).
@@ -17,10 +17,10 @@
 
 ### Item Features
 - [Item System](#item-system)
-  - [Save System](#save-system)
-  - [ItemSO (ScriptableObject)](#itemso-scriptableobject)
-  - [Item Spawner](#item-spawner)
-  - [Inventory System](#Inventory-System)
+- [Save System](#save-system)
+- [ItemSO (ScriptableObject)](#itemso-scriptableobject)
+- [Item Spawner](#item-spawner)
+- [Inventory System](#inventory-system)
 
 ### Points System
 - [Level Stars](#level-stars)
