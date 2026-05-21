@@ -25,7 +25,7 @@ Up to **4 players** can join the same session, each controlling their own bug fr
  
 ```mermaid
 flowchart TD
-    subgraph PLAYER["📱 Player"]
+    subgraph PLAYER["Player"]
         P1[Open app] --> P2[Press start]
         P2 --> P3A[Scan QR code]
         P2 --> P3B[Input IP manually]
@@ -33,7 +33,7 @@ flowchart TD
         P3B --> P4
     end
 
-    subgraph HOST["🖥️ Host"]
+    subgraph HOST["Host"]
         H1[Open application on PC or TV] --> H2[Wait for players to join]
         H2 --> H3[Press start when ready]
     end
@@ -41,7 +41,7 @@ flowchart TD
     P4 --> H2
     H3 --> T1
 
-    subgraph TOGETHER["🎮 Together"]
+    subgraph TOGETHER["Together"]
         T1[Players explore and find items] --> T2[Player picks up an item]
         T2 --> T3[Alarm and timer start]
         T3 --> T4[Players race to collect items]
