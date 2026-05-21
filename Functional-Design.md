@@ -172,6 +172,6 @@ The special idle triggers automatically after the bug has been still for a few s
  
 A trigger zone below the map catches anything that falls off the play area.
  
-. **Items** that fall out of bounds are removed from the world
-. **Bugs** that fall out of bounds are teleported back to a set spawn point
+**Items** that fall out of bounds are removed from the world.
+**Bugs** that fall out of bounds are teleported back to a set spawn point.
 This prevents players from getting permanently lost outside the play area.
