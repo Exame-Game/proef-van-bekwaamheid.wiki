@@ -239,7 +239,7 @@ Encodes the host's local IP address into a 256×256 QR code texture and displays
 
 ---
 
-![img](./resources/qrcodegenerator__flowchart.svg)
+![img](./resources/qrcodegenerator_flowchart.svg)
 
 ---
 
