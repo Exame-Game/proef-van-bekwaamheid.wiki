@@ -273,9 +273,7 @@ It supports the **Standard** shader's `_Mode` and `_Surface` properties (compati
 | `_fadeAlpha` | `float` | `0.15` | Target alpha when occluding (0 = invisible, 1 = opaque) |
 | `_fadeSpeed` | `float` | `8.0` | Alpha change rate per second (`Mathf.MoveTowards`) |
 
-### How It Works
-
-Every `LateUpdate`, the script casts a ray from the main camera toward the player. For each hit in `_wallLayer`, all child `Renderer` components on the hit collider are collected. The script maintains a `Dictionary<Renderer, bool>` (`_rendererStates`) tracking whether each renderer is currently occluding.
+<img alt="image" src="https://github.com/user-attachments/assets/672add95-3b78-4753-a58c-4581f1cbb19d" />
 
 - **Occluding renderer** - `FadeOut()` is called: the material switches to transparent mode and alpha moves toward `_fadeAlpha`.
 - **No longer occluding** - `FadeIn()` is called: alpha moves back to `1.0`. Once fully restored, the material is switched back to opaque mode and the renderer is removed from tracking.
@@ -623,17 +621,7 @@ Plays the collected item's `DOTweenAnimation`, waits for its duration, then disa
 
 `ItemPickUp` uses a simple three-state machine to prevent input conflicts between pick up and release.
 
-```
-Empty
- └── interact pressed -> TryPickUpServerRpc() -> WaitingForRelease
-
-WaitingForRelease
- └── interact released -> Holding
-
-Holding
- ├── interact held    -> accumulate _holdTime
- └── interact released -> ReleaseItemServerRpc(_holdTime >= _throwHoldTime ? _holdTime : 0f) -> Empty
-```
+<img alt="image" src="https://github.com/user-attachments/assets/a6d13817-8c85-4268-bb1a-1ee689907539" />
 
 The `WaitingForRelease` state exists to prevent an immediate release being registered if the player holds the button down after picking up.
 
@@ -697,12 +685,7 @@ A simple data container pairing a `Rarity` tier to an integer point value. Popul
 
 On `OnEnable`, `LevelStars` subscribes to `InventoryData.OnItemAdded` and immediately calls `UpdateStars()` to sync with the current inventory state. On `OnDisable` it unsubscribes and kills any running DOTween sequence to prevent animation artifacts.
 
-```
-OnItemAdded ->  UpdateStars()
-                 ├── GetTotalStarPoints()  -> sum (itemCount * rarityPoints) per tier
-                 ├── AnimateStarVisuals()  -> DOTween sequence fills stars sequentially
-                 └── CheckIfReachedThreeStars() -> sets _hasReachedThreeStars flag
-```
+<img alt="image" src="https://github.com/user-attachments/assets/f957a82b-a91a-496b-b031-3a4a10cabb36" />
 
 ### Star Fill Calculation
 
@@ -746,15 +729,8 @@ When all three stars reach full fill, `_hasReachedThreeStars` is set to `true`. 
 
 ### Behavior
 
-```
-StartTimerAndCycle()        <- called on first item pickup
- └── ResetTimer()
-      └── StartCycleIEnumerator()
-           ├── _timeRemaining -= deltaTime each frame
-           ├── UpdateHourglass() -> fillAmount = remaining / total
-           ├── DayNightCycle.ApplyCycle(1 - remaining / total)
-           └── _timeRemaining <= 0 -> TriggerGameOver() -> OnGameLost
-```
+<img alt="image" src="https://github.com/user-attachments/assets/15bbf396-e190-4fe3-9a6a-6b9aa6f9e2ec" />
+
 
 The hourglass fills from full to empty as time runs out. The day/night cycle progresses from `t = 0` (start of day) to `t = 1` (end of day) in sync with the timer.
 
@@ -852,14 +828,7 @@ If any gradient or curve is left unconfigured in the Inspector, `InitializeDefau
 
 ### Input Flow
 
-```
-OnMove() [owner client]
- └── SendMoveServerRpc(input)
-      └── _move = input [server]
-           └── FixedUpdate -> Lerp -> MovePlayer() [server]
-```
-
-`OnMove` is wired manually to the Input System and guards against non-owners via `IsOwner`. The ServerRpc uses `RequireOwnership = false` to ensure the server accepts the input regardless of ownership configuration.
+<img alt="image" src="https://github.com/user-attachments/assets/67213757-bf84-49c5-bd92-8b42ea715eab" />
 
 ### Movement
 
@@ -917,16 +886,7 @@ When the player is neither walking nor carrying, a coroutine (`DoSpecialIdle`) s
 
 After triggering, the coroutine resets so the cycle repeats. If the player moves or picks something up before the timer expires, the coroutine is cancelled and restarts from zero once the player goes idle again.
 
-```
-Update()
- ├── isIdle == false -> StopCoroutine if running, return
- └── isIdle == true  -> start DoSpecialIdle if not already running
-
-DoSpecialIdle()
- 1. Wait Random(_minWait, _maxWait) seconds
- 2. Fire "specialIdle" trigger on Animator
- 3. Reset coroutine ref -> cycle repeats on next Update
-```
+<img alt="image" src="https://github.com/user-attachments/assets/2c7cacd3-a0ee-49d5-9f96-1c27abf17432" />
 
 ### Setup
 
@@ -948,11 +908,7 @@ DoSpecialIdle()
 
 ### Behavior
 
-```
-OnTriggerEnter(Collider other)
- ├── Layer == "PickUp" -> Destroy(other.gameObject)
- └── else -> teleport to (Random[0,3], 10, Random[0,3])
-```
+<img alt="image" src="https://github.com/user-attachments/assets/9317a24a-8089-4332-848c-c7499c853c77" />
 
 The teleport destination is a hardcoded Y of `10`, placing objects above typical floor level so they fall back down naturally (assuming gravity/physics is active). X and Z are randomized between 0 and 2 (inclusive - `Random.Range(int, int)` is exclusive on the upper bound).
 
