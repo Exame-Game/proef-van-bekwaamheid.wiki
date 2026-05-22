@@ -964,15 +964,7 @@ The `#if UNITY_EDITOR` guard prevents `Application.Quit()` from being compiled i
 
 ### Behavior
 
-```
-Start()
- └── FindObjectsByType<Item>() -> cache all item Colliders
-
-Update()
- └── For each collider:
-      ├── collider.enabled == true -> skip
-      └── collider.enabled == false -> _onFirstPickUp.Invoke(), disable self
-```
+<img alt="image" src="https://github.com/user-attachments/assets/e8775d10-bae4-4d63-af99-6bf93d1a39f1" />
 
 ### Known Limitations
 
