@@ -29,6 +29,11 @@ This is the central wiki for our exam project. Here you will find all details ab
 ### Quality & Results
  
 * **[Test Footage](./Testfootage):** Evidence of working features and demos.
+
+### Documentation
+
+* **[SCRUM](./SCRUM):** All SCRUM related documents.
+
 ---
  
 ## Team
