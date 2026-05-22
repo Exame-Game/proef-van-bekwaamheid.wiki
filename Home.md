@@ -16,7 +16,7 @@ This is the central wiki for our exam project. Here you will find all details ab
  
 ### Development & Process
  
-* **[Agile Planning](https://github.com/Exame-Game/Mars-Crash/blob/develop/WIki_References/20260213_121103.jpg):** How tasks were divided.
+* **[Agile Planning](https://github.com/Exame-Game/Mars-Crash/blob/develop/WIki_References/20260213_121103.jpg):** How tasks were divided. (Check [gitflow](./Gitflow) for the documented version)
 * **[Gitflow](./Gitflow):** Our rules for version control and collaboration via GitHub.
 * **[Pipeline](./Pipeline):** Team structure and tools used during development.
 * **[Meeting Notes](./Notulen):** Reports from meetings, sprint reviews, and retrospectives.
