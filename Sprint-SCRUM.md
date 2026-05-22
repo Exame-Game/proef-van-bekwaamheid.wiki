@@ -295,6 +295,31 @@ Game UI | 100
 <li><strong>Improve alarm system</strong> - Make it more interesting (e.g., alarm wakes insect that calls 112)</li>
 </ol>
 <hr>
+<h2>Sprint 3 Retrospective</h2>
+<h3>Positive</h3>
+<ul>
+<li>Documentation quality</li>
+<li>Passion visible in the art</li>
+<li>Strong presentation delivery</li>
+<li>Team willingness to work late</li>
+</ul>
+<h3>Negative</h3>
+<ul>
+<li>No tutorial implemented</li>
+<li>Significant missing UI elements in game</li>
+<li>Workplace distractions (ants on table)</li>
+</ul>
+<h3>Start Doing</h3>
+<ul>
+<li>Take vacation time</li>
+<li>Conduct more research</li>
+</ul>
+<h3>Stop Doing</h3>
+<ul>
+<li>Markdown documentation issues</li>
+<li>Mixing school work with project time</li>
+</ul>
+<hr>
 <h2>Key Takeaways</h2>
 <ul>
 <li><strong>Communication is essential</strong> - Clear concept explanation during presentations</li>
