@@ -272,6 +272,10 @@ Lightweight DOTween utility for sliding any RectTransform between a hidden and v
 
 ---
 
+![img](./resources/uislider.gif)
+
+---
+
 ### Core Logic
 On `Awake`, sets `anchoredPosition` to `hiddenPosition`. `SlideIn` tweens to `visiblePosition`, `SlideOut` tweens to `hiddenPosition`. `Toggle` checks `_isVisible` and calls the appropriate method. All tweens use `SetUpdate(true)`.
 
