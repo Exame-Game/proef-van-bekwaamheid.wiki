@@ -70,6 +70,6 @@ Participants played through the level with the following goal: complete the leve
 
 ### Test Recording
 
-Video documentation available: [Insert video link]
+Video documentation available: https://youtube.com/shorts/IvKj4uFU9ig
 
 ---
