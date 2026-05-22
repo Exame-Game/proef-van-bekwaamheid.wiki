@@ -110,6 +110,10 @@ Singleton that tracks all active player transforms in a Cinemachine target group
 
 ---
 
+![img](./resources/playercameramanager_flowchart.svg)
+
+---
+
 ### Core Logic
 `PlayerCameraManager` is a singleton. When a player spawns, `PlayerNetworkSetup.OnNetworkSpawn` calls `RegisterPlayer(transform)`, adding the player's transform to the `CinemachineTargetGroup` with weight 1 and radius 2. Cinemachine automatically adjusts the framing to include all members. On despawn, `UnregisterPlayer` removes the transform and the camera reframes to the remaining players.
 
@@ -147,6 +151,10 @@ Singleton that manages all UI panels for both host and client. Panels slide in a
 | `hiddenOffset` | `Vector2` | Off-screen position panels tween from/to |
 | `slideDuration` | `float` | Tween duration in seconds |
 | `slideEase` | `Ease` | DOTween ease type for transitions |
+
+---
+
+![img](./resources/uimanager_flowchart.svg)
 
 ---
 
@@ -190,6 +198,10 @@ Handles camera permission, device setup, and per-interval QR code scanning on th
 
 ---
 
+![img](./resources/qrcodescanner_flowchart.svg)
+
+---
+
 ### Core Logic
 On `Start` (client builds only), requests camera permission via coroutine. If denied, switches UI to `ManualConnection`. If granted, polls `WebCamTexture.devices` every 0.5s up to 5 seconds. On timeout with no device, also falls back to `ManualConnection`. Once set up, prefers the first rear-facing camera at 1080p/30fps. `Update` keeps the `RawImage` aspect ratio and rotation synced to the live feed. `Scan()` is called externally by `ConnectionManager`'s coroutine - it decodes a frame with ZXing, validates the result as a proper IPv4, and fires `OnIPDecoded` which hands the IP to `StartClient`.
 
@@ -224,6 +236,10 @@ Encodes the host's local IP address into a 256×256 QR code texture and displays
 | `_storeEncodedTexture` | `Texture2D` | Reused 256×256 texture for QR output |
 | `rawImageReceiver` | `RawImage` | UI element displaying the QR code |
 | `IPText` | `TextMeshProUGUI` | Displays the raw IP string alongside QR |
+
+---
+
+![img](./resources/qrcodegenerator__flowchart.svg)
 
 ---
 
@@ -316,6 +332,10 @@ Fades out wall renderers that are occluding the line of sight between the camera
 
 ---
 
+![img](./resources/playerwаllocclusion_flowchart.svg)
+
+---
+
 ### Core Logic
 In `LateUpdate`, casts `_heightSamples` rays from camera to evenly spaced points along the player's height. Any renderer on a wall object that intersects these rays is added to `_currentFrameHits`. Then the full `_rendererStates` dictionary is iterated: renderers present in current hits are faded out (material switched to transparent, alpha lerped toward `_fadeAlpha`); renderers absent are faded back in. Once alpha reaches 1, the material is restored to opaque mode and the renderer is removed from tracking. On `OnNetworkDespawn`, all tracked renderers are instantly restored to opaque and the dictionary is cleared.
 
@@ -384,6 +404,10 @@ Switches scene lights to a red flickering alarm state and restores them cleanly 
 
 ---
 
+![img](./resources/alarmmode_flowchart.svg)
+
+---
+
 ### Core Logic
 On `Awake`, saves color, intensity, enabled state, and any existing `LightFlicker` settings for every registered light. `ActivateAlarmMode` adds a `LightFlicker` component if missing (or reuses the existing one), sets flicker speed to 10 and min intensity to 5, and sets light color to red. Static alarm lights are simply enabled and set to red. `DeactivateAlarmMode` restores each light to its saved state - if it originally had no `LightFlicker`, the component is destroyed; if it did, its parameters are restored.
 
@@ -416,6 +440,10 @@ Fully tears down the active multiplayer session and rebuilds it from scratch - d
 | `itemSpawner` | `ItemSpawner` | Resets and respawns items |
 | `itemCollection` | `ItemCollection` | Refreshes inventory display |
 | `_onGameReset` | `UnityEvent` | Fired after full reset completes |
+
+---
+
+![img](./resources/restartgame_flowchart.svg)
 
 ---
 
