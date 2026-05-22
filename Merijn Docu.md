@@ -300,6 +300,48 @@ Every frame, calls `transform.LookAt(Camera.main.transform.position, Vector3.up)
 All features related to the items in the game, such as the base item spawning.
 
 ## Item Spawner
+##### Mechanic: Item Spawner
+
+**Script:** `ItemSpawner.cs`
+**Category:** `Gameplay` / `Networking`
+**Dependencies:** `NetworkManager`, `NetworkObject`, `ItemSO`, `Item`
+
+---
+
+##### Overview
+Server-only system that resets and respawns items across the map at defined spawn points, respecting per-rarity count caps and ground-flush placement.
+
+---
+
+##### Key Fields
+
+| Field | Type | Description |
+|---|---|---|
+| `_spawnPoints` | `GameObject[]` | World positions to attempt spawns at |
+| `_rarityRules` | `RaritySpawnRule[]` | Max count per rarity tier |
+| `AvailableItems` | `List<ItemSO>` | Pool of spawnable item definitions |
+| `_currentItems` | `int` | Running count of spawned items |
+
+---
+
+![img](./resources/itemspawner_flowchart.svg)
+
+---
+
+##### Core Logic
+Server-only. `Initialize` calls `ResetItems` then `SpawnItems`. `ResetItems` finds all `Item` components in the scene, despawns their `NetworkObject`, and destroys them. `SpawnItems` iterates spawn points, skips any with an existing item in range (OverlapSphere), picks a random affordable item within rarity caps, raycasts down to find the ground, instantiates and network-spawns the prefab, then adjusts Y by the collider's half-height so it sits flush on the surface.
+
+---
+
+##### Networking Behaviour
+- All logic guarded by `NetworkManager.Singleton.IsServer`.
+- Items are spawned as `NetworkObject`s and visible to all clients.
+
+---
+
+##### Notes
+- `_currentItems` is incremented but never used for a cap check — currently informational only.
+- `FindObjectsOfType<Item>()` in `ResetItems` may catch items that weren't spawned by this spawner.
 
 ### Gameplay Mechanics
 All features related to the visual gameplay mechanics, such as the day night cycle, game timer, and alarm mode.
