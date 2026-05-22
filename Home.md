@@ -30,9 +30,10 @@ This is the central wiki for our exam project. Here you will find all details ab
  
 * **[Test Footage](./Testfootage):** Evidence of working features and demos.
 
-### Documentation
+### SCRUM
 
-* **[SCRUM](./SCRUM):** All SCRUM related documents.
+* **[Sprint SCRUM](./Sprint-SCRUM):** Sprint Planning, Review, Retrospective, Refinement.
+* **[Daily SCRUM](./Daily-SCRUM):** Stand up and Stand Down.
 
 ---
  
