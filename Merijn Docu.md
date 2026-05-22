@@ -55,7 +55,7 @@ Bootstraps the multiplayer session. Determines at startup whether this build run
 
 ---
 
-[img](./resources/connection_manager_flowchart.svg)
+![img](./resources/connection_manager_flowchart.svg)
 
 ---
 
