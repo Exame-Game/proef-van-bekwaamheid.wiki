@@ -55,6 +55,10 @@ Bootstraps the multiplayer session. Determines at startup whether this build run
 
 ---
 
+[img](./resources/connection_manager_flowchart.svg)
+
+---
+
 ### Core Logic
 On enable, waits for `NetworkManager.Singleton` to exist, then calls `InitializeHostAndClient()`.
 That method first reverts any existing session (despawn players -> shutdown NGO -> unsubscribe scanner). <br>
