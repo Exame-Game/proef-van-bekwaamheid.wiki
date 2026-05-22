@@ -9,7 +9,7 @@
 - [Camera](#camera)
 - [Animations & Visual Feedback](#animations..visual.feedback)
 - [UI Overview](#ui.overview)
-- [Out.of.Bounds](#out.of.bounds)
+- [Out-of-Bounds](#out-of-bounds)
 
 ---
  
