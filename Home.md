@@ -34,6 +34,7 @@ This is the central wiki for our exam project. Here you will find all details ab
 
 * **[Sprint SCRUM](./Sprint-SCRUM):** Sprint Planning, Review, Retrospective, Refinement.
 * **[Daily SCRUM](./Daily-SCRUM):** Stand up and Stand Down.
+* **[Trello Board](https://trello.com/b/fDXaridR/proef-van-bekwaamheid)
 
 ---
  
