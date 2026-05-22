@@ -28,7 +28,7 @@ This is the central wiki for our exam project. Here you will find all details ab
 * **[Code Conventions](./Coding-Conventions):** Agreed conventions for Unity, C#, and Git.
 ### Quality & Results
  
-* **[Test Footage](./Testfootage):** Evidence of working features and demos.
+* **[Test Footage](./user-tests):** Evidence of working features and demos.
 
 ### SCRUM
 
