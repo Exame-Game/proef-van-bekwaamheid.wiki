@@ -1,6 +1,6 @@
 # Daily Standups and Standdowns
 
-## Week 1
+## Week of March 18-24
 
 ### March 18 - Wednesday
 
@@ -68,7 +68,7 @@
 
 ---
 
-## Week 2
+## Week of March 23-29
 
 ### March 23 - Monday
 
@@ -128,27 +128,17 @@
 
 ### March 27 - Friday
 
-**Standup:**
-- Leon VL: (Not listed)
-- Lois: (Not listed)
-- Nola: (Not listed)
-- Nadine: (Not listed)
-- Leon K: (Not listed)
-- Florian: (Not listed)
-- Merijn: (Not listed)
-
 **Standdown:**
 - Leon VL: Created blockout level, finalized level design
 - Lois: Created color palettes, concept sketches, UI checklist, screen sketches
 - Nola: Modeled first main character, modeled chair, documentation
 - Nadine: Refined style, created model, modeled easel, textured Nola's stool, Unity gallery scene, documentation
 - Leon K: GitHub support, sprint planning, Scrum poker, tested network movement, searched for solutions
-- Florian: (Not listed)
 - Merijn: Fixed client connection to host
 
 ---
 
-## Week 3
+## Week of March 30 - April 5
 
 ### March 30 - Monday
 
@@ -157,12 +147,9 @@
 - Lois: UI sketches
 - Nola: Rig character models
 - Nadine: Shader shiny effect, documentation
-- Leon K: (Not listed)
-- Florian: (Not listed)
 - Merijn: Connect player to client
 
 **Standdown:**
-- Leon VL: (Not listed)
 - Lois: Background, layout studies, style boards
 - Nola: Created character rig, attempted walk cycle
 - Nadine: Glow shader, documentation, 3D model, texture
@@ -178,14 +165,14 @@
 
 ---
 
+## Week of April 8-14
+
 ### April 8 - Wednesday
 
 **Standup:**
-- Leon VL: (Not listed)
 - Nadine: Main character texturing, lamp shaders, model items
 - Nola: Idle animation, walk, carry animation, mood board environment
 - Leon K: Picking up objects
-- Florian: (Not listed)
 - Merijn: Movement development, QR code scanner
 - Lois: UI sketches start
 
@@ -204,8 +191,6 @@
 **Standup:**
 - Leon VL: Continue creating items for level
 - Nola: Create items, animation
-- Leon K: (Not listed)
-- Florian: (Not listed)
 - Merijn: Set up level, basic items
 
 **Standdown:**
@@ -213,7 +198,6 @@
 - Lois: UI, presentation, documentation, exam
 - Nola: Idle animation, strawberry, pull request, presentation
 - Nadine: Textured, art sheet, Dutch exam
-- Leon K: (Not listed)
 - Florian: Completed inventory
 - Merijn: Demo level
 
@@ -248,8 +232,6 @@
 - Lois: UI
 - Nola: Documentation, character animation, item texturing
 - Nadine: Documentation, guard and 3D items
-- Leon K: (Not listed)
-- Florian: (Not listed)
 - Merijn: Pull request, Florian's items
 
 **Standdown:**
@@ -257,20 +239,18 @@
 - Lois: Documentation, UI, GitHub
 - Nola: Textured, documentation, pull request
 - Nadine: Textured, documentation
-- Leon K: (Not listed)
 - Florian: Items
 - Merijn: Pull request, transparent walls, level blockout
 
 ---
 
+## Week of April 15-21
+
 ### April 15 - Wednesday
 
 **Standup:**
-- Leon VL: (Not listed)
-- Lois: (Not listed)
 - Nola: Items, character animations, documentation
 - Nadine: Character texturing, light shader, documentation
-- Leon K: (Not listed)
 - Florian: Dutch speech, item spawning
 - Merijn: Dutch speech, pull request items
 
@@ -279,7 +259,6 @@
 - Lois: UI, documentation
 - Nola: Textured, photoshoot
 - Nadine: Textured, documentation
-- Leon K: (Not listed)
 - Florian: Worked on items
 - Merijn: GitHub assistance
 
@@ -290,18 +269,13 @@
 **Standup:**
 - Leon VL: Level assembly
 - Lois: UI, documentation
-- Nola: (Not listed)
 - Nadine: Guard, documentation
-- Leon K: (Not listed)
-- Florian: (Not listed)
 - Merijn: Item spawning
 
 **Standdown:**
 - Leon VL: Level assembly, modeled, textures
 - Lois: UI, documentation
-- Nola: (Not listed)
 - Nadine: Item list, textured, documentation
-- Leon K: (Not listed)
 - Florian: Enemies, assisted Merijn and Leon
 - Merijn: Item spawning
 
@@ -324,7 +298,6 @@
 - Nola: Animated, enemy model
 - Nadine: Modeled, textured, documentation
 - Leon K: Pickup, interact mechanics
-- Florian: (Not listed)
 - Merijn: Exam
 
 ---
@@ -356,9 +329,10 @@
 **Standdown:**
 - Leon K: Item interaction completed
 - Leon VL: Completed bed, changed layout, PowerPoint
-- Merijn: (Not listed)
 
 ---
+
+## Week of May 6-12
 
 ### May 6 - Wednesday
 
@@ -415,9 +389,10 @@
 - Nola: Box, UI placeholder, documentation
 - Leon K: Item collection, PR, shader outline
 - Florian: Animation, created tool
-- Merijn: (Not listed)
 
 ---
+
+## Week of May 13-19
 
 ### May 13 - Wednesday
 
@@ -425,8 +400,6 @@
 - Nola: Level texturing, Unity setup
 - Lois: UI
 - Leon VL: Documentation, props creation
-- Merijn: (Not listed)
-- Florian: (Not listed)
 
 **Standdown:**
 - Leon VL: Documentation, vines
@@ -457,6 +430,8 @@
 - Merijn: Game timer, day/night cycle, improved UI, networking, disconnect player handling, tweens for UI
 
 ---
+
+## Week of May 20-26
 
 ### May 20 - Wednesday
 
@@ -489,5 +464,4 @@
 - Nola: Final level design, documentation, PR
 - Leon: Sound effects, UI, PR
 - Florian: Documentation, drop icon
-- Merijn: (Not listed)
 - Leon VL: Documentation, PR
