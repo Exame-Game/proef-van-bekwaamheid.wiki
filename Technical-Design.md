@@ -22,7 +22,7 @@
 - **[Item Spawner](#item-spawner)**
 - **[Inventory System](#inventory-system)**
 - **[Item Collection](#item-collection)**
-- **[Item Pickup](#item-pickup)**
+- **[Item Interaction](#item-interaction)**
 
 ### Networking & Camera
 - **[Connection Manager](#connection-manager)**
@@ -666,7 +666,7 @@ Plays the collected item's `DOTweenAnimation`, waits for its duration, then disa
 
 ---
 
-## Item Pickup
+## Item Interaction
 
 **Script:** `ItemPickUp.cs`  
 **Component type:** `NetworkBehaviour`  
