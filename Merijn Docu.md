@@ -84,11 +84,6 @@ If the client disconnects, `OnClientDisconnected` returns the UI to menu state a
 
 ---
 
-### Notes
-- APIPA addresses (`169.254.x.x`) will be returned by `GetLocalIPAddress()` if Wi-Fi is not the primary adapter - ensure phone and PC are on the same network.
-- `_nextSpawnIndex` is never reset between sessions; call `InitializeHostAndClient()` to reset it indirectly by restarting.
-- Manual IP fallback exists via `clientIpInputField` + `StartClient()` overload.
-
 ## Player Camera Manager
 ### Mechanic: Player Camera Manager
 
@@ -165,11 +160,6 @@ On `Start`, all panels are instantly moved to `hiddenOffset` and deactivated. Th
 
 ---
 
-### Notes
-- `SetHostUIState` is private - only callable internally. Use `SetHostUIStateFromInt` for UnityEvents.
-- Panels must have a `RectTransform`; missing one will cause a null-ref in `SlideIn`/`SlideOut`.
-- `DontDestroyOnLoad` is set - only one instance survives scene reloads.
-
 ## QR Code Scanner
 ### Mechanic: QR Code Scanner
 
@@ -209,11 +199,6 @@ On `Start` (client builds only), requests camera permission via coroutine. If de
 
 ---
 
-### Notes
-- `Scan()` silently returns if camera is not ready - safe to call repeatedly.
-- Editor builds check PlayMode tags to skip camera setup on the host player.
-- `ValidateIPv4` uses `byte.TryParse` on each octet - rejects APIPA and malformed strings equally.
-
 ## QR Code Generator
 ### Mechanic: QR Code Generator
 
@@ -242,10 +227,6 @@ Encodes the host's local IP address into a 256×256 QR code texture and displays
 On `Start`, allocates a 256×256 `Texture2D`. When `GenerateQRCode(ip)` is called, it passes the IP to `EncodeTextToQRCode`, which falls back to `"0.0.0.0"` if empty. ZXing's `BarcodeWriter` encodes the string into a `Color32[]` pixel array. That array is written into the texture via `SetPixels32` and applied. The texture is then assigned to the `RawImage`. The IP string is also displayed as text.
 
 ---
-
-### Notes
-- Texture is reused across calls - no GC allocations after `Start`.
-- Fallback `"0.0.0.0"` produces a scannable QR that will fail `ValidateIPv4` on the client side.
 
 ## UI Slider
 ### Mechanic: UI Slider
@@ -276,10 +257,6 @@ On `Awake`, sets `anchoredPosition` to `hiddenPosition`. `SlideIn` tweens to `vi
 
 ---
 
-### Notes
-- Unlike `UIManager`, positions are set in the inspector - more flexible but requires manual configuration per panel.
-- No `SetActive` toggling - panel stays active, just off-screen when hidden.
-
 ## Billboard
 ### Mechanic: Billboard
 
@@ -298,9 +275,6 @@ Makes any GameObject face the main camera every frame. Used for world-space UI o
 Every frame, calls `transform.LookAt(Camera.main.transform.position, Vector3.up)` to face the main camera.
 
 ---
-
-### Notes
-- `Camera.main` lookup every `Update` is a minor perf cost - consider caching if many billboards exist.
 
 ### Items
 All features related to the items in the game, such as the base item spawning.
@@ -349,11 +323,6 @@ In `LateUpdate`, casts `_heightSamples` rays from camera to evenly spaced points
 
 ---
 
-### Notes
-- Material mode switching targets the Standard shader; URP Lit shader uses different property names.
-- `r.materials` returns instances - changes are per-object and don't affect the shared material asset.
-- Null-check on renderer before access prevents errors when walls are destroyed mid-game.
-
 ## Day Night Cycle & Game Timer
 ### Mechanic: Day Night Cycle + Game Timer
 
@@ -387,10 +356,6 @@ In `LateUpdate`, casts `_heightSamples` rays from camera to evenly spaced points
 
 ---
 
-### Notes
-- `DynamicGI.UpdateEnvironment()` called every frame is expensive - consider throttling.
-- Default curves are built in code if inspector fields are left empty - the game works out of the box.
-
 ## Alarm Mode & Light Flicker
 ### Mechanic: Alarm Mode + Light Flicker
 
@@ -421,10 +386,6 @@ On `Awake`, saves color, intensity, enabled state, and any existing `LightFlicke
 `LightFlicker.Update` drives intensity via `Mathf.Sin(Time.time × speed)`, mapped to the `[minIntensity, maxIntensity]` range.
 
 ---
-
-### Notes
-- `LightFlicker` is a standalone component - can be placed on any light independently of `AlarmMode`.
-- `hadFlicker` flag ensures pre-existing flicker components survive deactivation.
 
 ### QoL Features
 All features related to the quality of life of the game, such as restarting the game, resetting the zone, and quitting the game.
@@ -465,9 +426,6 @@ Fully tears down the active multiplayer session and rebuilds it from scratch - d
 
 ---
 
-### Notes
-- The wait for `IsServer` assumes this always runs on the host build. Client builds should never call `RestartGameScene`.
-
 ## ResetZone
 ### Mechanic: Reset Zone
 
@@ -483,11 +441,6 @@ Teleports or destroys objects that fall into the trigger volume. Items are destr
 
 ### Core Logic
 On `OnTriggerEnter`, if the collider's layer is `PickUp`, the object is destroyed. Otherwise the object is teleported to a random (x,z) within 0–2 at y=10.
-
----
-
-### Notes
-- `Random.Range(0,3)` gives 0–2 inclusive. Adjust range to match actual level bounds.
 
 ---
 
